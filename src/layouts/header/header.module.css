@@ -1,0 +1,60 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  background: #0b1026;
+}
+
+.left {
+  height: 40px;
+  width: auto;
+}
+
+.middle {
+  color: black;
+  display: flex;
+direction: row;
+gap:14px;
+align-items: center;
+justify-content: center;
+}
+
+.middle svg {
+
+  width: 22px;
+  height: 22px;
+  fill: red;
+  
+}
+
+.userBtn {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: #a3e635;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.container {
+  position: relative;
+  background: #a3e635;
+  border-radius: 20px;
+}
+
+.menu {
+  position: absolute;
+  top: 100%;
+
+  margin-top: 10px;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  font-size: 13px;
+  background: white;
+  cursor: pointer;
+}

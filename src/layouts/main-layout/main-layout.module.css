@@ -1,0 +1,15 @@
+.container {
+min-height: 100vh;
+width: 100%;
+display: flex;
+flex-direction: column;
+
+
+}
+
+
+
+.outlet{
+flex:1;
+padding: 20px;
+}

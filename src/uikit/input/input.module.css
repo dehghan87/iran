@@ -1,0 +1,10 @@
+.input{
+width: 30%;
+border: 1px solid var(--border);
+
+border-radius: 12px;
+box-shadow: 10px gray;
+padding: 10px 12px ;
+
+background-color: #a3e635;
+}

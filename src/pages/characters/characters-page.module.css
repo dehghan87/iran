@@ -1,0 +1,41 @@
+
+
+
+.btn {
+
+display: flex;
+
+align-items: center;
+justify-content: space-around;
+margin-top: 20px;
+
+}
+
+
+.search{
+
+display: flex;
+flex-direction: column;
+align-items: center;
+
+margin: 20px;
+}
+
+
+
+.prev {
+border-radius: 12px;
+width: 150px;
+height: 50px;
+    background: #a3e635;
+    font-size: medium;
+}
+
+
+.next {
+border-radius: 12px;
+width: 150px;
+height: 50px;
+    background: #a3e635;
+    font-size: medium;
+}

@@ -1,0 +1,14 @@
+.card{
+border: 1px solid var(--border);
+border-radius: 16px;
+background: var(--bg);
+
+padding: 14px;
+
+}
+
+img {
+width: 100%;
+border-radius: 14px;
+display: block;
+}
